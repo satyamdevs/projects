@@ -1,0 +1,12 @@
+[submodule "rusty-downloader"]
+	path = rusty-downloader
+	url = https://github.com/satyamdevs/rusty-downloader.git
+[submodule "RustMatchEngine"]
+	path = RustMatchEngine
+	url = https://github.com/satyamdevs/RustMatchEngine.git
+[submodule "TurbinePB_Q425_satyamdevs"]
+	path = TurbinePB_Q425_satyamdevs
+	url = https://github.com/satyamdevs/TurbinePB_Q425_satyamdevs.git
+[submodule "slash-contract"]
+	path = slash-contract
+	url = https://github.com/satyamdevs/slash-contract.git
